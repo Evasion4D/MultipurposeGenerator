@@ -1,7 +1,7 @@
 {
 	"FileVersion": 3,
-	"Version": 3,
-	"VersionName": "3.0.4",
+	"Version": 4,
+	"VersionName": "4.0.0",
 	"FriendlyName": "MultipurposeGenerator",
 	"Description": "",
 	"Category": "Modding",
@@ -22,6 +22,6 @@
 			"SemVersion": "^3.12.0"
 		}
 	],
-	"SemVersion": "3.0.4",
+	"SemVersion": "4.0.0",
 	"GameVersion": ">=502094"
 }
