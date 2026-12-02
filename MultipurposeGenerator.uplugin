@@ -1,7 +1,7 @@
 {
 	"FileVersion": 3,
 	"Version": 4,
-	"VersionName": "4.0.1",
+	"VersionName": "4.0.2",
 	"FriendlyName": "MultipurposeGenerator",
 	"Description": "",
 	"Category": "Modding",
@@ -19,9 +19,9 @@
 		{
 			"Name": "SML",
 			"Enabled": true,
-			"SemVersion": "^3.12.0"
+			"SemVersion": "^3.12.1"
 		}
 	],
-	"SemVersion": "4.0.1",
-	"GameVersion": ">=517554"
+	"SemVersion": "4.0.2",
+	"GameVersion": ">=520140"
 }
